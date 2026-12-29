@@ -13,6 +13,26 @@ I combine software engineering with practical business
 and industrial experience, focusing on solving real-world
 problems through technology.
 
+## Featured Projects
+
+### Fleet Control Plane
+
+**Real-time autonomous robot fleet management and incident response platform.**
+
+[![Fleet Control Plane](https://raw.githubusercontent.com/Viktor-82/fleet-control-plane/main/docs/screenshots/fleet-dashboard.webp)](https://github.com/Viktor-82/fleet-control-plane)
+
+- Real-time fleet telemetry and command execution.
+- Safety-oriented state machines and fault detection.
+- LangGraph incident orchestration with human-in-the-loop approval.
+- Persistent telemetry and incident history.
+- 38 automated tests and GitHub Actions CI.
+
+**Stack:** Python · FastAPI · LangGraph · Next.js · TypeScript · PostgreSQL · Redis · Docker
+
+[View Repository](https://github.com/Viktor-82/fleet-control-plane) · [Architecture & Documentation](https://github.com/Viktor-82/fleet-control-plane#architecture)
+
+---
+
 ## 🛠️ Technology Stack
 
 ### Frontend
