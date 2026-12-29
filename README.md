@@ -1,5 +1,18 @@
 ![Viktor — Software Engineering](assets/banner.svg)
 
+## About Me
+
+I design and build software systems across backend,
+web, mobile, and applied AI.
+
+My engineering interests include real-time distributed
+systems, intelligent automation, agent orchestration,
+and data-driven applications.
+
+I combine software engineering with practical business
+and industrial experience, focusing on solving real-world
+problems through technology.
+
 ## 🛠️ Technology Stack
 
 ### Frontend
