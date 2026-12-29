@@ -72,6 +72,7 @@ problems through technology.
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 
 ### Cloud & DevOps
 
@@ -88,3 +89,20 @@ problems through technology.
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+
+
+## Certifications
+
+**LangChain Academy**
+
+### AI Agents & Observability
+
+- [LangSmith Essentials](https://academy.langchain.com/certificates/n48edew8s8)
+- [Deep Agents](https://academy.langchain.com/certificates/zvgyntfbrh)
+- [Agent Observability and Evaluations](https://academy.langchain.com/certificates/sj9pzrmn4p)
+
+### AI Engineering Foundations
+
+- [Introduction to LangChain — Python](https://academy.langchain.com/certificates/eyckqj5ytt)
+- [Introduction to LangGraph — Python](https://academy.langchain.com/certificates/ps2tetazlr)
+
