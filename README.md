@@ -1,7 +1,4 @@
-
-# Hi, I'm Viktor 👋
-
-### Full-Stack & Mobile Software Developer | AI & LLM Integration
+![Viktor — Software Engineering](assets/banner.svg)
 
 ## 🛠️ Technology Stack
 
